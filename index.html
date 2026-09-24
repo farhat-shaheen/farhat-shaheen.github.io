@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Farhat Shaheen | Local SEO Content Writer for Service Businesses</title>
+<meta name="description" content="Farhat Shaheen writes SEO-focused homepages, service pages, location pages, and blogs for local businesses in the USA, UK, UAE, and Europe. 140+ projects across 12+ industries.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,600&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#1B2A41; --muted:#56637A; --paper:#FFFFFF; --mist:#F1F4F8; --line:#DCE2EA;
+  --link:#1A0DAB; --url:#1E6B45; --star:#E8A200;
+  --serif:"Newsreader",Georgia,serif; --sans:"Public Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--sans);color:var(--ink);background:var(--paper);line-height:1.6;font-size:17px}
+a{color:var(--link)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--link);outline-offset:3px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+nav{border-bottom:1px solid var(--line);position:sticky;top:0;background:rgba(255,255,255,.96);z-index:5}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;height:64px;gap:16px}
+.brand{font-family:var(--serif);font-size:1.3rem;font-weight:600;text-decoration:none;color:var(--ink)}
+nav ul{list-style:none;display:flex;gap:22px;margin:0;padding:0;font-size:.95rem}
+nav ul a{color:var(--muted);text-decoration:none}
+nav ul a:hover{color:var(--ink)}
+h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.15;margin:0 0 .5em}
+h2{font-size:clamp(1.8rem,3.5vw,2.4rem)}
+h3{font-size:1.35rem}
+section{padding:80px 0;border-bottom:1px solid var(--line)}
+.lead{max-width:62ch;color:var(--muted);font-size:1.08rem}
+
+/* Hero: a local search result */
+.hero{padding:72px 0 88px;background:var(--mist)}
+.search{display:flex;align-items:center;gap:12px;background:#fff;border:1px solid var(--line);border-radius:28px;padding:12px 20px;max-width:620px;box-shadow:0 1px 3px rgba(27,42,65,.08);color:var(--muted);font-size:1rem}
+.search svg{flex:none}
+.results{margin-top:28px;max-width:720px}
+.result{background:#fff;border:1px solid var(--line);border-radius:12px;padding:28px 30px}
+.result .crumb{font-size:.9rem;color:var(--url)}
+.result h1{font-size:clamp(2rem,4.6vw,3.1rem);color:var(--link);margin:.2em 0 .35em}
+.rating{display:flex;align-items:center;gap:8px;font-size:.92rem;color:var(--muted);margin-bottom:14px}
+.stars{color:var(--star);letter-spacing:2px}
+.result p{margin:0 0 18px;max-width:60ch}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:1px solid var(--line);margin-top:6px}
+.facts div{padding:14px 12px 0 0}
+.facts strong{display:block;font-family:var(--serif);font-size:1.6rem}
+.facts span{font-size:.88rem;color:var(--muted)}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+.btn{display:inline-block;padding:11px 20px;border-radius:22px;font-weight:600;font-size:.95rem;text-decoration:none;border:1px solid var(--line);color:var(--link);background:#fff}
+.btn.primary{background:var(--link);border-color:var(--link);color:#fff}
+.dim{opacity:.55;margin-top:14px}
+.dim .result{padding:18px 30px}
+.dim .bar{height:10px;background:var(--line);border-radius:5px;margin:8px 0}
+
+/* About */
+.about{display:grid;grid-template-columns:1.3fr 1fr;gap:56px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
+.chips li{border:1px solid var(--line);border-radius:18px;padding:5px 13px;font-size:.9rem;background:#fff}
+.quick{background:var(--mist);border-radius:12px;padding:24px 26px}
+.quick dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:10px 18px;font-size:.95rem}
+.quick dt{color:var(--muted)}
+.quick dd{margin:0;font-weight:500}
+
+/* Case studies */
+.case{display:grid;grid-template-columns:260px 1fr;gap:40px;padding:36px 0;border-top:1px solid var(--line)}
+.case:first-of-type{border-top:0}
+.case .meta{font-size:.92rem;color:var(--muted)}
+.case .meta b{display:block;color:var(--ink);font-weight:600;margin-top:10px}
+.case p{margin:0 0 12px;max-width:62ch}
+.case ul{margin:0 0 14px;padding-left:20px}
+.samples a{margin-right:16px;font-weight:500;white-space:nowrap}
+
+/* Work list */
+.group{margin-top:34px}
+.group h3{font-size:1.15rem;margin-bottom:10px}
+.worklist{list-style:none;padding:0;margin:0;border-top:1px solid var(--line)}
+.worklist li{display:flex;justify-content:space-between;gap:20px;padding:12px 0;border-bottom:1px solid var(--line);flex-wrap:wrap}
+.worklist .site{font-weight:600}
+.worklist .site small{display:block;font-weight:400;color:var(--muted);font-size:.88rem}
+.worklist .links{font-size:.92rem}
+.worklist .links a{margin-left:14px}
+
+/* Process */
+.steps{counter-reset:s;list-style:none;padding:0;margin:28px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px 32px}
+.steps li{counter-increment:s;padding-left:44px;position:relative}
+.steps li::before{content:counter(s);position:absolute;left:0;top:-2px;font-family:var(--serif);font-size:1.7rem;color:var(--link)}
+
+/* Contact */
+.contact{background:var(--ink);color:#fff;border-bottom:0}
+.contact .lead{color:#C9D2E0}
+.contact .btn{border-color:#fff;color:#fff;background:transparent}
+.contact .btn.primary{background:#fff;color:var(--ink)}
+footer{padding:24px 0;font-size:.85rem;color:var(--muted)}
+
+@media (max-width:760px){
+  nav ul{display:none}
+  .about,.case{grid-template-columns:1fr;gap:18px}
+  .facts{grid-template-columns:1fr 1fr 1fr}
+  .result{padding:22px}
+  section{padding:56px 0}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="brand" href="#top">Farhat Shaheen</a>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#case-studies">Case studies</a></li>
+      <li><a href="#work">All work</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <div class="search" aria-hidden="true">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#56637A" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+      local seo content writer for service businesses
+    </div>
+
+    <div class="results">
+      <article class="result">
+        <div class="crumb">farhat-shaheen.github.io › portfolio</div>
+        <h1>Farhat Shaheen, Local SEO Content Writer</h1>
+        <div class="rating"><span class="stars" aria-hidden="true">★★★★★</span> 140+ projects · USA, UK, UAE &amp; Europe</div>
+        <p>I help local businesses create SEO-focused website content that attracts search traffic, explains services clearly, and turns visitors into leads. Homepages, service pages, location pages, and blogs.</p>
+        <div class="facts">
+          <div><strong>140+</strong><span>Content projects</span></div>
+          <div><strong>12+</strong><span>Industries</span></div>
+          <div><strong>4</strong><span>Markets served</span></div>
+        </div>
+        <div class="actions">
+          <a class="btn primary" href="#case-studies">See case studies</a>
+          <a class="btn" href="#contact">Discuss your project</a>
+        </div>
+      </article>
+      <div class="dim" aria-hidden="true">
+        <div class="result"><div class="bar" style="width:40%"></div><div class="bar" style="width:75%"></div><div class="bar" style="width:60%"></div></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section id="about">
+  <div class="wrap about">
+    <div>
+      <h2>About me</h2>
+      <p class="lead">I write website content for local businesses, healthcare clinics, wellness brands, home service companies, repair businesses, and professional service providers.</p>
+      <p>Rather than writing around keywords alone, I create pages that answer real customer questions, build trust, and support long-term organic growth. Every piece is written with search intent, readability, and user experience in mind.</p>
+      <h3 style="margin-top:28px">What I write</h3>
+      <ul class="chips">
+        <li>Local SEO website content</li><li>Homepage copy</li><li>Service pages</li><li>Location pages</li>
+        <li>SEO blogs</li><li>Healthcare content</li><li>Home services content</li><li>AI content editing</li>
+        <li>Content strategy</li><li>Conversion-focused copy</li>
+      </ul>
+      <h3 style="margin-top:28px">Industries</h3>
+      <ul class="chips">
+        <li>Healthcare &amp; medical clinics</li><li>Rheumatology</li><li>Aesthetics &amp; wellness</li><li>Hair restoration</li>
+        <li>HVAC &amp; plumbing</li><li>Roofing</li><li>Landscaping</li><li>Phone &amp; device repair</li>
+        <li>Construction</li><li>Professional services</li><li>E-commerce</li><li>AI &amp; SaaS tools</li>
+      </ul>
+    </div>
+    <aside class="quick">
+      <h3>Quick facts</h3>
+      <dl>
+        <dt>Location</dt><dd>Bahawalpur, Pakistan</dd>
+        <dt>Markets</dt><dd>USA, UK, UAE, Europe</dd>
+        <dt>Experience</dt><dd>140+ SEO content projects</dd>
+        <dt>Focus</dt><dd>Local SEO content &amp; website copy</dd>
+        <dt>Availability</dt><dd>Remote</dd>
+      </dl>
+      <h3 style="margin-top:24px">Blog formats</h3>
+      <p style="margin:0;font-size:.95rem">Educational, comparison, problem and solution, question-based, trending, and buying guides.</p>
+    </aside>
+  </div>
+</section>
+
+<section id="case-studies">
+  <div class="wrap">
+    <h2>Selected case studies</h2>
+    <p class="lead">Complete content systems, not isolated articles: service pages, supporting blogs, and internal links built to work together.</p>
+
+    <article class="case">
+      <div class="meta"><h3><a href="https://singharthritis.com/" target="_blank" rel="noopener">Singh Arthritis &amp; Rheumatology Clinic</a></h3>
+        <b>Industry</b>Healthcare, rheumatology<b>Market</b>Orlando, Florida<b>Scope</b>Homepage, service, condition pages, blogs</div>
+      <div>
+        <p>A local rheumatology practice needed content that explains complex conditions in plain language, supports local search, and guides patients toward specialist care.</p>
+        <ul>
+          <li>Homepage built around searches like "rheumatologist in Orlando" and "lupus specialist in Orlando"</li>
+          <li>Service pages for infusion, musculoskeletal ultrasound, shockwave therapy, PRP, and medical weight loss</li>
+          <li>Condition clusters and comparison blogs, such as PRP vs cortisone injections for knee osteoarthritis</li>
+        </ul>
+        <div class="samples"><a href="https://docs.google.com/document/d/1Zd_Qpn6uhVu75qTwdRMdZ5sj_Mrh9_1jicRxFJGuHHw/edit?tab=t.0" target="_blank" rel="noopener">Read project sample</a></div>
+      </div>
+    </article>
+
+    <article class="case">
+      <div class="meta"><h3><a href="https://crowehvac.com/" target="_blank" rel="noopener">Crowe HVAC &amp; Plumbing</a></h3>
+        <b>Industry</b>HVAC, plumbing, home services<b>Market</b>Memphis, Tennessee<b>Scope</b>Service pages, emergency pages, blogs</div>
+      <div>
+        <p>A local content system covering two intent groups: customers ready to hire, and homeowners researching a problem first.</p>
+        <ul>
+          <li>Service pages for AC service, plumbing, residential and commercial HVAC, and emergency repair in Memphis</li>
+          <li>Troubleshooting blogs, such as why your AC is running but not cooling</li>
+          <li>Comparison guides, such as tankless vs traditional water heaters</li>
+        </ul>
+        <div class="samples">
+          <a href="https://drive.google.com/open?id=1RqekCiZ2LqhCrSUZ5vnc4f3TVlALrsz_G5WYFm5f8xI" target="_blank" rel="noopener">AC service page</a>
+          <a href="https://drive.google.com/open?id=1Z7Aj-T5_MH2xUtT0t1YaB-rd3cmAbmDIfGZUjRFhf4g" target="_blank" rel="noopener">Plumbing page</a>
+          <a href="https://drive.google.com/open?id=1qLGtRh2ypUA0x51ccxeIQnBIsSjU5IvqzWxnc9gegas" target="_blank" rel="noopener">Water heater comparison</a>
+          <a href="https://drive.google.com/open?id=1isM4AaL0IVy_o18JYkdI9W18SvJm0IR82T2A6-f7wAg" target="_blank" rel="noopener">AC troubleshooting blog</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="case">
+      <div class="meta"><h3><a href="https://lueuraesthetics360.com/" target="_blank" rel="noopener">Lueur Aesthetics 360</a></h3>
+        <b>Industry</b>Aesthetics, wellness, hair restoration<b>Market</b>Florida<b>Scope</b>Blog strategy across search intents</div>
+      <div>
+        <p>A blog strategy organized by search intent, so a reader can start with a concern, compare treatments, and move toward a consultation.</p>
+        <ul>
+          <li>Hair restoration content, such as female hair loss in Florida and hair restoration vs transplant</li>
+          <li>Comparison articles, such as fillers vs biostimulators and PDO threads vs facelift</li>
+          <li>Question-based and trending topics, such as regenerative aesthetics in 2026</li>
+        </ul>
+        <div class="samples"><a href="https://docs.google.com/document/d/1REfl884vruQ-I-91U9roKBhM8JWjcEZaFjX88xivKK4/edit?tab=t.0" target="_blank" rel="noopener">Read work sample</a></div>
+      </div>
+    </article>
+
+    <article class="case">
+      <div class="meta"><h3>UK phone &amp; device repair cluster</h3>
+        <b>Industry</b>Phone and device repair<b>Market</b>Multiple UK cities<b>Scope</b>Location and service pages</div>
+      <div>
+        <p>A large set of service and location pages for FoneTech, Fone World, and Tech World UK, each distinct despite covering similar services.</p>
+        <ul>
+          <li>Pages such as iPhone repair in Fareham, Samsung repair in Farnborough, and MacBook repair in Plymouth</li>
+          <li>Device-specific problems, trust factors, and local relevance on every page</li>
+          <li>Keyword variation to avoid duplication across the cluster</li>
+        </ul>
+        <div class="samples"><a href="https://docs.google.com/document/d/1-fOp2JfMn1rZOcYgqk05TvlXcz3sJCx_blvlmyNw9qw/edit?tab=t.0" target="_blank" rel="noopener">Read work sample</a></div>
+      </div>
+    </article>
+
+    <article class="case">
+      <div class="meta"><h3><a href="https://bustamanteroofing.com/" target="_blank" rel="noopener">Roofing &amp; home services</a></h3>
+        <b>Industry</b>Roofing, construction<b>Market</b>USA<b>Scope</b>Homepage, service pages, blogs</div>
+      <div>
+        <p>Content for high-urgency searches like leaks and storm damage, written to inform quickly and earn enough trust for an inspection request.</p>
+        <ul>
+          <li>Residential, commercial, emergency, and replacement roofing pages</li>
+          <li>Problem and solution messaging without exaggerated claims</li>
+          <li>Supporting blogs that strengthen the service pages</li>
+        </ul>
+        <div class="samples"><a href="https://docs.google.com/document/d/1HTOYSRrwc8QqEr05JHt_1vFoMd6LY-siRooKmWi4VLo/edit?tab=t.0" target="_blank" rel="noopener">Read writing sample</a></div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section id="work">
+  <div class="wrap">
+    <h2>All projects</h2>
+    <p class="lead">Websites I have written content for, with samples where available.</p>
+
+    <div class="group">
+      <h3>Local websites</h3>
+      <ul class="worklist">
+        <li><span class="site"><a href="http://rusticmountainestates.com" target="_blank" rel="noopener">Rustic Mountain Estates</a></span>
+          <span class="links"><a href="https://docs.google.com/document/d/1zpn8doRRnhT1IVDDtzQysX1io6H8dESUwzRo1VqwI8k/edit?tab=t.0" target="_blank" rel="noopener">Sample 1</a><a href="https://docs.google.com/document/d/11n3ruJ-96tgLlvApxXVRTSCi6YHRUr1PpYGdbfwFuSA/edit?tab=t.0" target="_blank" rel="noopener">Sample 2</a><a href="https://docs.google.com/document/d/1dU7SL5QKQggPazyoT8LyF67DVEkkXhbez2fmQCBrcxw/edit?tab=t.0" target="_blank" rel="noopener">Sample 3</a></span></li>
+        <li><span class="site"><a href="https://www.xolaboatcharters.com/" target="_blank" rel="noopener">Xola Boat Charters</a></span>
+          <span class="links"><a href="https://docs.google.com/document/d/1ciSLJlQyJYs00oc3stQKQKmnl66BBsnAc3yeJJd1IPM/edit?tab=t.0" target="_blank" rel="noopener">Sample</a></span></li>
+      </ul>
+    </div>
+
+    <div class="group">
+      <h3>USA local sites</h3>
+      <ul class="worklist">
+        <li><span class="site"><a href="https://crowehvac.com/" target="_blank" rel="noopener">Crowe HVAC &amp; Plumbing</a><small>HVAC and plumbing</small></span><span class="links"><a href="#case-studies">Case study</a></span></li>
+        <li><span class="site"><a href="https://bustamanteroofing.com/" target="_blank" rel="noopener">Bustamante Roofing</a><small>Roofing</small></span><span class="links"><a href="#case-studies">Case study</a></span></li>
+        <li><span class="site"><a href="https://embraceelectrology.com/" target="_blank" rel="noopener">Embrace Electrology</a><small>Aesthetics</small></span></li>
+        <li><span class="site"><a href="https://lueuraesthetics360.com/" target="_blank" rel="noopener">Lueur Aesthetics 360</a><small>Aesthetics and wellness</small></span><span class="links"><a href="#case-studies">Case study</a></span></li>
+        <li><span class="site"><a href="https://timelessaestheticstn.com/" target="_blank" rel="noopener">Timeless Aesthetics TN</a><small>Aesthetics</small></span></li>
+        <li><span class="site"><a href="https://surplussolutions.co.uk/" target="_blank" rel="noopener">Surplus Solutions</a><small>Professional services</small></span></li>
+        <li><span class="site"><a href="https://yololandscape.com/" target="_blank" rel="noopener">Yolo Landscape</a><small>Landscaping</small></span></li>
+      </ul>
+    </div>
+
+    <div class="group">
+      <h3>Healthcare</h3>
+      <ul class="worklist">
+        <li><span class="site"><a href="https://singharthritis.com/" target="_blank" rel="noopener">Singh Arthritis &amp; Rheumatology</a><small>Complete project: homepage, service pages, condition pages, blogs</small></span><span class="links"><a href="#case-studies">Case study</a></span></li>
+      </ul>
+    </div>
+
+    <div class="group">
+      <h3>Product photography</h3>
+      <ul class="worklist">
+        <li><span class="site"><a href="https://welpix.com/" target="_blank" rel="noopener">Welpix</a></span>
+          <span class="links"><a href="https://docs.google.com/document/d/197bshFmoWS68iuUsbA2hjmId0gVWpzN4T2NN7mmadeE/edit?tab=t.0" target="_blank" rel="noopener">Sample 1</a><a href="https://docs.google.com/document/d/1tMt7x-I9ty7e-Es8xqW86MF7FYPtiDngomuM3q0hoRk/edit?tab=t.0" target="_blank" rel="noopener">Sample 2</a></span></li>
+      </ul>
+    </div>
+
+    <div class="group">
+      <h3>UK phone and device repair</h3>
+      <ul class="worklist">
+        <li><span class="site">FoneTech UK</span><span class="links"><a href="https://fonetech-sheffield.co.uk/" target="_blank" rel="noopener">Sheffield</a><a href="https://fonetech-york.co.uk/" target="_blank" rel="noopener">York</a><a href="https://fonetech-redditch.co.uk/" target="_blank" rel="noopener">Redditch</a></span></li>
+        <li><span class="site">Fone World UK</span><span class="links"><a href="http://foneworld-hove.co.uk/" target="_blank" rel="noopener">Hove</a><a href="http://foneworld-chichester.co.uk/" target="_blank" rel="noopener">Chichester</a><a href="http://foneworld-chatham.co.uk/" target="_blank" rel="noopener">Chatham</a><a href="http://foneworld-fareham.co.uk/" target="_blank" rel="noopener">Fareham</a><a href="https://foneworld-plymouth.co.uk/" target="_blank" rel="noopener">Plymouth</a><a href="http://foneworld-farnborough.com" target="_blank" rel="noopener">Farnborough</a></span></li>
+        <li><span class="site"><a href="https://techworlduk.co/" target="_blank" rel="noopener">Tech World UK</a></span></li>
+      </ul>
+    </div>
+
+    <div class="group">
+      <h3>Tool sites (complete content)</h3>
+      <ul class="worklist">
+        <li><span class="site">Jumble Solver</span>
+          <span class="links"><a href="https://docs.google.com/document/d/1wnKyUXZyd3Xa0n2DpWk5FkA2W9tsF-JL6Bz_Cbrt_2c/edit?tab=t.0" target="_blank" rel="noopener">Sample 1</a><a href="https://docs.google.com/document/d/1iZKQWVeXhJH975tFJIYtHOX8m9Gqw-tvXvYPqyOXMI8/edit?tab=t.0" target="_blank" rel="noopener">Sample 2</a><a href="https://docs.google.com/document/d/1AfxKjoqQW2mSbGKJjnQmT5NSTheFYoSPDSOMOjLoVuc/edit?tab=t.0" target="_blank" rel="noopener">Sample 3</a></span></li>
+        <li><span class="site"><a href="https://brategenrator.lovable.app" target="_blank" rel="noopener">Brat Generator</a></span>
+          <span class="links"><a href="https://docs.google.com/document/d/1BDB9c6TZ4Qm98h6xX6wSwNWuEy_IWPyrB_STu58hm-U/edit?tab=t.0" target="_blank" rel="noopener">Sample 1</a><a href="https://docs.google.com/document/d/1JeK9BUKp2k7CqdESuJBT5BApmbQTCGlS4hDH7hC-qAA/edit?tab=t.0" target="_blank" rel="noopener">Sample 2</a><a href="https://docs.google.com/document/d/1SbWeD83VyunqYyL65QG8gElj1ki8dg8_AJ53KAoWRnE/edit?tab=t.0" target="_blank" rel="noopener">Sample 3</a></span></li>
+        <li><span class="site"><a href="https://bottlenecklab.com/" target="_blank" rel="noopener">Bottleneck Lab</a></span>
+          <span class="links"><a href="https://docs.google.com/document/d/1-w_4rJWK4MHQyGyyjFA8G9LvBosCL0yJqPwI-eoGImI/edit?tab=t.z2dn0za5jjxv" target="_blank" rel="noopener">Sample</a></span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="process">
+  <div class="wrap">
+    <h2>How I work</h2>
+    <p class="lead">The same seven steps on every project, from first brief to publication-ready content.</p>
+    <ol class="steps">
+      <li>Understand the business and its target audience.</li>
+      <li>Research search intent and relevant keywords.</li>
+      <li>Analyze competitors and content opportunities.</li>
+      <li>Build a clear content structure.</li>
+      <li>Write engaging, SEO-focused content.</li>
+      <li>Edit for readability, accuracy, and natural keyword placement.</li>
+      <li>Deliver publication-ready content.</li>
+    </ol>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="wrap">
+    <h2>Let's build content that works</h2>
+    <p class="lead">Need a complete website, SEO service pages, educational blogs, or a long-term content partner? Tell me about your project.</p>
+    <div class="actions">
+      <a class="btn primary" href="mailto:farhatshaheen009@gmail.com">Email me</a>
+      <a class="btn" href="https://www.linkedin.com/in/farhat-shaheen-475178369/" target="_blank" rel="noopener">Connect on LinkedIn</a>
+      <a class="btn" href="https://workar.com/gigs/farhatahmad/write-high-converting-local-seo-website-content" target="_blank" rel="noopener">Hire me on Workar</a>
+    </div>
+  </div>
+</section>
+
+<footer><div class="wrap">© 2026 Farhat Shaheen. Local SEO content writer.</div></footer>
+</body>
+</html>
